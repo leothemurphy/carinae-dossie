@@ -1,0 +1,69 @@
+Package: carinae-dossie
+Version: 0.16.0
+Architecture: amd64
+Maintainer: CarinaeOS <repositorio-dossie@carinae-os.pt>
+Installed-Size: 43376
+Depends: libbrotli1, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libpng16-16t64, zlib1g, pkexec
+Recommends: fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2, fonts-dejavu-core, curl, hunspell-pt-pt, mythes-pt-pt
+Suggests: hunspell-pt-pt
+Filename: pool/carinae-dossie_0.16.0_amd64.deb
+Size: 11539948
+MD5sum: 1e292e07c5bd60d9665e53f093fdc179
+SHA1: a0d1c3a561b5b7e9bee41e80c7c52d4ec54ead24
+SHA256: 90a3636d4a4a43b6fed2d3a604d33706c935c7ca60d15a6691ef1fadbd6ecbd2
+Section: editors
+Priority: optional
+Homepage: https://carinae-os.pt
+Description: Carinae Dossiê (Beta) — o processador de texto do CarinaeOS
+ Abre, edita e salva documentos do Word (.docx), com a fita, os atalhos e o
+ aspeto do Word. O que não sabe editar ainda (tabelas, imagens, cabeçalhos)
+ fica guardado tal e qual. Feito em Rust.
+ .
+ Versão BETA: ainda não está completa e pode ter erros.
+
+Package: carinae-dossie
+Version: 0.17.0
+Architecture: amd64
+Maintainer: CarinaeOS <repositorio-dossie@carinae-os.pt>
+Installed-Size: 44560
+Depends: libbrotli1, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libpng16-16t64, zlib1g, pkexec
+Recommends: fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2, fonts-dejavu-core, curl, hunspell-pt-pt, mythes-pt-pt
+Suggests: hunspell-pt-pt
+Filename: pool/carinae-dossie_0.17.0_amd64.deb
+Size: 11754480
+MD5sum: 17090520d670123e066af5a4b4f44b4d
+SHA1: 1af15595c292ad73cf057dbbb7ba71e69b0df77a
+SHA256: eefd7d35b05cf809ed9a2c48c954d759300ab4353af403cddb1d15165d00b8a2
+Section: editors
+Priority: optional
+Homepage: https://carinae-os.pt
+Description: Carinae Dossiê (Beta) — o processador de texto do CarinaeOS
+ Abre, edita e salva documentos do Word (.docx), com a fita, os atalhos e o
+ aspeto do Word. O que não sabe editar ainda (tabelas, imagens, cabeçalhos)
+ fica guardado tal e qual. Feito em Rust.
+ .
+ Versão BETA: ainda não está completa e pode ter erros.
+
+Package: carinae-dossie
+Version: 0.18.0
+Architecture: amd64
+Maintainer: CarinaeOS <repositorio-dossie@carinae-os.pt>
+Installed-Size: 46708
+Depends: libbrotli1, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libpng16-16t64, zlib1g, pkexec
+Recommends: fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2, fonts-dejavu-core, curl, hunspell-pt-pt, mythes-pt-pt
+Suggests: hunspell-pt-pt
+Filename: pool/carinae-dossie_0.18.0_amd64.deb
+Size: 12211648
+MD5sum: 4d395573623ab7e92712c4b2239b176d
+SHA1: 1b094c6ae965e3b99005523825378f12a19c1bfe
+SHA256: 6b30c19a3af33cbf58efdc9da8e5f3c9fc3d7935d15fabf84dd8e99b69ba40ca
+Section: editors
+Priority: optional
+Homepage: https://carinae-os.pt
+Description: Carinae Dossiê (Beta) — o processador de texto do CarinaeOS
+ Abre, edita e salva documentos do Word (.docx), com a fita, os atalhos e o
+ aspeto do Word. O que não sabe editar ainda (tabelas, imagens, cabeçalhos)
+ fica guardado tal e qual. Feito em Rust.
+ .
+ Versão BETA: ainda não está completa e pode ter erros.
+

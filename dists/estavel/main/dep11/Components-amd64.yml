@@ -1,0 +1,58 @@
+---
+File: DEP-11
+Version: '0.16'
+Origin: carinaeos-dossie
+MediaBaseUrl: https://leothemurphy.github.io/carinae-dossie
+---
+Type: desktop-application
+ID: carinae-dossie.desktop
+Package: carinae-dossie
+Name:
+  C: Carinae Dossiê
+  pt: Carinae Dossiê
+  pt_BR: Carinae Dossiê
+Summary:
+  C: Documentos do Word (.docx) com a fita e os atalhos do Word
+  pt: Documentos do Word (.docx) com a fita e os atalhos do Word
+  pt_BR: Documentos do Word (.docx) com a fita e os atalhos do Word
+Description:
+  C: >-
+    <p>O processador de texto do CarinaeOS. Abre, edita e salva documentos do Word (.docx), do LibreOffice (.odt), Rich Text, páginas da Web e texto simples, com a fita, os atalhos de teclado e o aspeto do Word.</p><p>Tabelas, imagens e formas, cabeçalhos e rodapés, sumário, notas de rodapé, colunas, marca de água, estilos e temas, tabelas com estilos e fórmulas, WordArt e letra capitular, gráficos, equações, legendas, citações, bibliografia e índice remissivo, impressão em série com envelopes e etiquetas, comentários, alterações controladas, comparar documentos, restringir a edição, modo de leitura, destaques e janela dividida, modelos prontos, hifenização, números de linha, recuperação de documentos, ortografia, correção automática e sinónimos em português e PDF.</p><p>O que ainda não sabe editar fica guardado tal e qual no ficheiro.</p><p>Versão BETA: ainda não está completa e pode ter erros. Atualiza-se sozinho (avisa quando há versão nova).</p>
+  pt: >-
+    <p>O processador de texto do CarinaeOS. Abre, edita e salva documentos do Word (.docx), do LibreOffice (.odt), Rich Text, páginas da Web e texto simples, com a fita, os atalhos de teclado e o aspeto do Word.</p><p>Tabelas, imagens e formas, cabeçalhos e rodapés, sumário, notas de rodapé, colunas, marca de água, estilos e temas, tabelas com estilos e fórmulas, WordArt e letra capitular, gráficos, equações, legendas, citações, bibliografia e índice remissivo, impressão em série com envelopes e etiquetas, comentários, alterações controladas, comparar documentos, restringir a edição, modo de leitura, destaques e janela dividida, modelos prontos, hifenização, números de linha, recuperação de documentos, ortografia, correção automática e sinónimos em português e PDF.</p><p>O que ainda não sabe editar fica guardado tal e qual no ficheiro.</p><p>Versão BETA: ainda não está completa e pode ter erros. Atualiza-se sozinho (avisa quando há versão nova).</p>
+  pt_BR: >-
+    <p>O processador de texto do CarinaeOS. Abre, edita e salva documentos do Word (.docx), do LibreOffice (.odt), Rich Text, páginas da Web e texto simples, com a fita, os atalhos de teclado e o aspeto do Word.</p><p>Tabelas, imagens e formas, cabeçalhos e rodapés, sumário, notas de rodapé, colunas, marca de água, estilos e temas, tabelas com estilos e fórmulas, WordArt e letra capitular, gráficos, equações, legendas, citações, bibliografia e índice remissivo, impressão em série com envelopes e etiquetas, comentários, alterações controladas, comparar documentos, restringir a edição, modo de leitura, destaques e janela dividida, modelos prontos, hifenização, números de linha, recuperação de documentos, ortografia, correção automática e sinónimos em português e PDF.</p><p>O que ainda não sabe editar fica guardado tal e qual no ficheiro.</p><p>Versão BETA: ainda não está completa e pode ter erros. Atualiza-se sozinho (avisa quando há versão nova).</p>
+DeveloperName:
+  C: CarinaeOS
+ProjectLicense: LicenseRef-proprietary
+Url:
+  homepage: https://carinae-os.pt
+Categories:
+  - Office
+  - WordProcessor
+Keywords:
+  C:
+    - word
+    - documento
+    - texto
+    - docx
+    - dossie
+Launchable:
+  desktop-id:
+    - carinae-dossie.desktop
+Icon:
+  cached:
+    - name: carinae-dossie_carinae-dossie.png
+      width: 64
+      height: 64
+    - name: carinae-dossie_carinae-dossie.png
+      width: 128
+      height: 128
+  remote:
+    - url: icones/carinae-dossie-128.png
+      width: 128
+      height: 128
+Releases:
+  - version: 0.18.0
+    type: development
+---

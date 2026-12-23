@@ -1,0 +1,39 @@
+Architectures: amd64
+Codename: estavel
+Components: main
+Date: Wed, 23 Dec 2026 19:06:14 +0000
+Label: CarinaeOS Dossiê
+Origin: CarinaeOS
+Suite: estavel
+MD5Sum:
+ 3942b4ec37f87572abacd1495af0bb47             3144 main/binary-amd64/Packages
+ 615227b17d13c162e3602a84e0b86863              961 main/binary-amd64/Packages.gz
+ f1a21ad7b98dc134d3a00ae6b6910023             4121 main/dep11/Components-amd64.yml
+ d323f6a2b5b00e9eb311a67f01490fd8             1061 main/dep11/Components-amd64.yml.gz
+ 2f7cc66841d8d9eadd0fafd77c90745b             5861 main/dep11/icons-128x128.tar.gz
+ 1515d1dcf5fe1e1da7ad661be3f6126b             2252 main/dep11/icons-48x48.tar.gz
+ 136e5d02037cc222ca58d595c4c64eff             2713 main/dep11/icons-64x64.tar.gz
+SHA1:
+ a4dac5771847a43c2c07abbec342021947b7a928             3144 main/binary-amd64/Packages
+ 14d4b51188561992cb84695685b25028ba2b802a              961 main/binary-amd64/Packages.gz
+ 0e18ed38abce56e7291299ae7bd972750bba5bfd             4121 main/dep11/Components-amd64.yml
+ 19f5ce5a408713b83a8cf01d53a07789d215a018             1061 main/dep11/Components-amd64.yml.gz
+ d3b9d86e6014db22ae2f572e78ba826c626d49d3             5861 main/dep11/icons-128x128.tar.gz
+ f3b1234663667469ae641e2d7e9fe7ea1db5eb47             2252 main/dep11/icons-48x48.tar.gz
+ d7639686627f2662eec3f683ed2a310ee6af4997             2713 main/dep11/icons-64x64.tar.gz
+SHA256:
+ afc33cf03f492e41c6d25c9fe603abf03db4299fc45f3d8a22203ebbf5a53204             3144 main/binary-amd64/Packages
+ 07800010f660b8af8e0aa8e24856e45733ac68abb8ed2a6fa9bc29e2051f29eb              961 main/binary-amd64/Packages.gz
+ 175a6dbb221f25b70f6f7bcc13a8ef837bf81da80c45a7910c38669a7db1da6d             4121 main/dep11/Components-amd64.yml
+ 0c053fe20a6046225c75166bf8023618b6cbf8f42e3bde7e5c8b7e6721c717b5             1061 main/dep11/Components-amd64.yml.gz
+ 543d519b54573b6648513b22a66042ed8138758a0d6cc5035fe17c5e07b79bb0             5861 main/dep11/icons-128x128.tar.gz
+ 687e0cd7f58731b17eb4c0e5041d0c26ba1e45aeba9b954f6566d72859b7821e             2252 main/dep11/icons-48x48.tar.gz
+ 2eb6326d86b8e8499d90ac8ade5891cae7e98e32e41590389fd8ea2675930b03             2713 main/dep11/icons-64x64.tar.gz
+SHA512:
+ d15dce0861252064e40c2c31755a6b6bffcdbfed2a462bbe458edc215e08662980f7d3852f31a3467a2ce85b0d5a5bd0d840d3a0c5b29b10b2e69177c2113015             3144 main/binary-amd64/Packages
+ 42fb8afb3182fde6c49cdd79cdb1ad08a0db6cc580f950432e3eba47f1981f99426af6b1f65aacb86eacac953d5eb65e53d55c34ec336ef6b38a74b9514108a7              961 main/binary-amd64/Packages.gz
+ 93473b474cea63e981912fa56afc8081501700e6d2ee7162541a9aac3efe8321cabbaea42abcd7e2b467764c0163a7419907254c699d3f734cd011f1ab7fed26             4121 main/dep11/Components-amd64.yml
+ 7bc5fa9771bdaf669822c6593866f76db0b873eef5736e962f8d7a71e1ca3a444a3f56e1f3623ce61ddd464a08b4fa0f1bf6191004d28a811e1f2e075545de27             1061 main/dep11/Components-amd64.yml.gz
+ f1ac94b1c9871a4e448e4f4ddfec6d503ab8b88ca5dcecc533be0ed591e830d893f18e3cb1d92259e21bd56ea8d80120c9b4a45a4e96320061dea9b0adb15ffd             5861 main/dep11/icons-128x128.tar.gz
+ d4d936d896fb2ac3728f336ab9ccbb5635aee8f7a6ced6ab42c8cbbd2aebbf6ee4f33cad2f213f3f0537f219a16d88877fb750e5fd72e52584ad488a7703ae85             2252 main/dep11/icons-48x48.tar.gz
+ 9cb9d241d7a71967b45fb36b9947102d5bad4d15bda37bfe440af79dbfe52064196eb73a4b32938ace26fa7b216fe8e5ce4b3e200de36bf1fdb4413c91c7711b             2713 main/dep11/icons-64x64.tar.gz

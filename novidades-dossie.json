@@ -1,0 +1,235 @@
+{
+ "versao": "0.18.0",
+ "estado": "beta",
+ "data": "23/12/2026",
+ "novidades": [
+  "Abrir e salvar documentos do LibreOffice (.odt), Rich Text, páginas da Web e texto simples",
+  "Ficheiro › Novo: 8 modelos prontos (carta, currículo, orçamento…) e os seus próprios",
+  "Ficheiro › Informações (propriedades) e Opções",
+  "Recupera o que ficou por salvar se o Dossiê se fechar de repente",
+  "Hifenização, números de linha e colunas equilibradas",
+  "Margens, orientação e tamanho do papel diferentes em cada secção"
+ ],
+ "historico": [
+  {
+   "versao": "0.17.0",
+   "data": "23/12/2026",
+   "novidades": [
+    "Modo de Leitura, Esquema Web, Destaques, Rascunho e Foco, no separador Exibir",
+    "Destaques: abrir e fechar títulos, promover, despromover e mudar capítulos inteiros de sítio",
+    "Várias páginas, páginas lado a lado e janela dividida em duas",
+    "Painel de Navegação com os títulos e as miniaturas das páginas",
+    "Barras de deslocamento; arrastar com o rato já seleciona sempre o texto"
+   ]
+  },
+  {
+   "versao": "0.16.0",
+   "data": "23/12/2026",
+   "novidades": [
+    "Comparar: dois documentos num só, com as diferenças marcadas",
+    "Restringir Edição: só leitura, só comentários ou só alterações controladas, com ou sem senha",
+    "Idioma: cada texto com o dicionário da sua língua, ou sem verificação",
+    "Marcação: toda, simples, sem marcação ou o original; e de que pessoas",
+    "Painel de Revisões: a lista das alterações, para aceitar ou rejeitar uma a uma"
+   ]
+  },
+  {
+   "versao": "0.15.0",
+   "data": "23/12/2026",
+   "novidades": [
+    "Envelopes e folhas de etiquetas (Avery), com um só destinatário ou um para cada pessoa da lista",
+    "Editar Lista de Destinatários: escolher quem recebe, procurar, ordenar, tirar repetidos e corrigir; e escrever uma lista nova",
+    "Bloco de Endereço, Linha de Saudação e Corresponder Campos",
+    "Regras: Se… Então… Senão…, saltar destinatários, numerar as cartas",
+    "Corrigido: um documento com letra muito pequena podia fechar a app; o cursor nas células centradas"
+   ]
+  },
+  {
+   "versao": "0.14.0",
+   "data": "23/12/2026",
+   "novidades": [
+    "Citações e Bibliografia (Referências): fontes, Gerir Fontes, estilos APA, Chicago, Harvard, IEEE, ISO 690 e MLA",
+    "Índice Remissivo: Marcar Entrada (Alt+Shift+X), Marcar Todas, Inserir e Atualizar Índice",
+    "F9 atualiza também a bibliografia e o índice remissivo"
+   ]
+  },
+  {
+   "versao": "0.13.0",
+   "data": "15/12/2026",
+   "novidades": [
+    "Inserir: Folha de Rosto, Página em Branco, Marcador e Referência Cruzada",
+    "Legendas («Figura 1»), Índice de Ilustrações e Campos (F9 atualiza)",
+    "Equações (prontas ou escritas como no Word), Gráficos com os dados numa tabela e Ícones",
+    "Símbolo ▾ com 48 símbolos e fita Inserir mais compacta"
+   ]
+  },
+  {
+   "versao": "0.12.0",
+   "data": "14/12/2026",
+   "novidades": [
+    "Imagens e formas com pegas: mudar o tamanho e rodar com o rato",
+    "Separador Formato da Imagem/Forma: Posição, Moldar Texto, Avançar/Recuar, Rodar, Tamanho e Recortar",
+    "Inserir: Caixa de Texto, WordArt e Letra Capitular",
+    "Imagens rodadas, invertidas e recortadas dos documentos do Word aparecem certas"
+   ]
+  },
+  {
+   "versao": "0.11.0",
+   "data": "14/12/2026",
+   "novidades": [
+    "Separador Design da Tabela: 39 estilos de tabela do Word, opções de estilo, sombreado e bordas",
+    "Layout da Tabela: Propriedades, Unir e Dividir Células, Dividir Tabela, Distribuir, Ajuste Automático, Alinhamento",
+    "Ordenar, Repetir Linhas de Cabeçalho, Converter texto/tabela e Fórmula (=SUM)",
+    "Arrastar com o rato a linha entre colunas",
+    "As tabelas dos documentos do Word aparecem com as cores e bordas certas"
+   ]
+  },
+  {
+   "versao": "0.10.0",
+   "data": "13/12/2026",
+   "novidades": [
+    "Modificar Estilo, Criar Novo Estilo e o painel Estilos (Alt+Ctrl+Shift+S)",
+    "Design: Temas, Cores, Tipos de Letra, Conjuntos de Estilos e Espaçamento entre Parágrafos",
+    "Janela Tabulações (com pontinhos e alinhamento à direita)",
+    "Listas: bibliotecas de marcadores e numeração, listas de vários níveis e títulos numerados",
+    "Sinónimos com o tipo de palavra por extenso"
+   ]
+  },
+  {
+   "versao": "0.9.0",
+   "data": "13/12/2026",
+   "novidades": [
+    "Correção Automática ao escrever (listas, aspas, maiúsculas, ©, travessões)",
+    "Ir Para (F5) e Localizar com maiúsculas e palavras inteiras",
+    "Arrastar texto com o rato e Colar Só Texto (Ctrl+Alt+V)",
+    "Sinónimos (Shift+F7)",
+    "Selecionar todo o texto com formatação semelhante"
+   ]
+  },
+  {
+   "versao": "0.8.0",
+   "data": "13/12/2026",
+   "novidades": [
+    "Texto à volta das imagens e formas (Formatar Forma › Moldar texto)",
+    "Referências: Sumário automático e notas de rodapé e de fim",
+    "Layout: colunas e quebras de secção",
+    "Design: marca d'água, cor da página e limites da página",
+    "Duplo clique no cabeçalho ou no rodapé para escrever lá, na própria página",
+    "Correspondências: cartas em série a partir de uma lista (.xlsx da Planilha ou .csv)",
+    "Comentários: responder e resolver"
+   ]
+  },
+  {
+   "versao": "0.7.0",
+   "data": "12/12/2026",
+   "novidades": [
+    "Ortografia em português: palavras erradas sublinhadas a vermelho, sugestões no botão direito e Revisão › Ortografia (F7)",
+    "Comentários: Revisão › Novo Comentário e um painel à direita com todos os comentários",
+    "Controlar Alterações: o que se escreve fica sublinhado e o que se apaga fica riscado; Aceitar e Rejeitar",
+    "O PDF exportado tem texto que se pode selecionar, copiar e procurar",
+    "As formas arrastam-se com o rato (e mexem-se com as setas)"
+   ]
+  },
+  {
+   "versao": "0.6.0",
+   "data": "11/12/2026",
+   "novidades": [
+    "Formas: Inserir › Formas (retângulo, oval, linha, seta, caixa de texto)",
+    "Duplo clique numa forma para mudar o tamanho, a posição, as cores e o texto",
+    "As formas, caixas de texto e imagens soltas dos documentos do Word aparecem no sítio certo"
+   ]
+  },
+  {
+   "versao": "0.5.0",
+   "data": "11/12/2026",
+   "novidades": [
+    "Cabeçalhos e rodapés: aparecem em cada página e escrevem-se em Inserir › Cabeçalho / Rodapé (ou duplo clique no topo ou no fundo da página)",
+    "Números de página: Inserir › Número de Página (também «Página 1 de 3»)",
+    "Primeira página diferente (para capas)"
+   ]
+  },
+  {
+   "versao": "0.4.0",
+   "data": "11/12/2026",
+   "novidades": [
+    "Tabelas: Inserir › Tabela, escrever nas células, Tab entre células e o separador Layout da Tabela (linhas e colunas)",
+    "As tabelas dos seus documentos do Word já se editam (incluindo células unidas)",
+    "Corrigido: o espaço entre linhas estava maior do que no Word"
+   ]
+  },
+  {
+   "versao": "0.3.0",
+   "data": "10/12/2026",
+   "novidades": [
+    "Layout: Margens, Orientação (Retrato/Paisagem), Tamanho do papel e a janela Configurar Página",
+    "Inserir: Imagens, Link (Ctrl+K, editar e remover) e Data e Hora",
+    "Arquivo: Imprimir (pelas impressoras do sistema) e Exportar PDF",
+    "Página Inicial: Sombreamento e Bordas do parágrafo",
+    "Estilos: Criar um Estilo a partir do parágrafo",
+    "Revisão: Contar Palavras",
+    "Depois de uma ligação, o texto já não continua azul e sublinhado"
+   ]
+  },
+  {
+   "versao": "0.2.0",
+   "data": "10/12/2026",
+   "novidades": [
+    "Janela Fonte (Ctrl+D ou o ↘ do grupo Fonte): fonte, estilo, tamanho, cor, sublinhados, tachado duplo, versaletes, maiúsculas, oculto e espaçamento entre caracteres",
+    "Janela Parágrafo (o ↘ do grupo Parágrafo): alinhamento, recuos, especial, espaçamento antes/depois, entre linhas (pelo menos, exatamente, múltiplos), manter com o próximo, manter linhas juntas, linhas órfãs/viúvas, quebra antes",
+    "Os títulos já não ficam sozinhos no fim da página (como no Word)",
+    "Galeria de estilos com os estilos do documento e lista de todos os estilos",
+    "Pincel de Formatação (duplo clique fica ligado; Ctrl+Shift+C / Ctrl+Shift+V)",
+    "Maiúsculas e Minúsculas (Aa e Shift+F3)",
+    "Corrigido: sublinhado e realce desenhados demasiado grossos"
+   ]
+  },
+  {
+   "versao": "0.1.5",
+   "data": "10/12/2026",
+   "novidades": [
+    "Faixa de cima como a da Carinae Planilha: o símbolo do Carinae, o nome, as abas e o nome do documento",
+    "Cor da janela em Arquivo: Azul (Word), Roxo (CarinaeOS), Cinza escuro ou Preto (fica guardada)"
+   ]
+  },
+  {
+   "versao": "0.1.4",
+   "data": "10/12/2026",
+   "novidades": [
+    "Ícone novo com o símbolo do Carinae, igual ao da Carinae Planilha"
+   ]
+  },
+  {
+   "versao": "0.1.3",
+   "data": "10/12/2026",
+   "novidades": [
+    "Régua horizontal e vertical, como no Word: arraste os recuos (primeira linha, deslocamento, esquerda e direita)",
+    "Os botões das abas Inserir e Exibir já não têm textos por cima uns dos outros",
+    "Sem a barra azul repetida: salvar, desfazer e refazer passam para a linha das abas",
+    "Exibir › Régua mostra ou esconde a régua"
+   ]
+  },
+  {
+   "versao": "0.1.2",
+   "data": "10/12/2026",
+   "novidades": [
+    "O ícone do Dossiê aparece na barra e no dock",
+    "A lista de documentos recentes guarda sempre o caminho completo"
+   ]
+  },
+  {
+   "versao": "0.1.1",
+   "data": "10/12/2026",
+   "novidades": [
+    "O ícone do Dossiê aparece na barra e no dock",
+    "A lista de documentos recentes guarda sempre o caminho completo"
+   ]
+  },
+  {
+   "versao": "0.1.0",
+   "data": "10/12/2026",
+   "novidades": [
+    "Primeira versão (Beta): abrir, editar e salvar documentos do Word (.docx), com a fita e os atalhos do Word"
+   ]
+  }
+ ]
+}

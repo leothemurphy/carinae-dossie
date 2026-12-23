@@ -1,0 +1,33 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: estavel
+Date: Wed, 23 Dec 2026 19:06:14 +0000
+Label: CarinaeOS Dossiê
+Origin: CarinaeOS
+Suite: estavel
+MD5Sum:
+ 3942b4ec37f87572abacd1495af0bb47             3144 Packages
+ 9968a1f4655201ec6b1c6dd16b207328              961 Packages.gz
+ 5f39df8384941de9b5ce16695c256f5e             1004 Packages.xz
+SHA1:
+ a4dac5771847a43c2c07abbec342021947b7a928             3144 Packages
+ b57ed2c5fad8249cb74a3c110729328a4f9b0fae              961 Packages.gz
+ 899fcac19f9a03631752d30b74174cb17a556e48             1004 Packages.xz
+SHA256:
+ afc33cf03f492e41c6d25c9fe603abf03db4299fc45f3d8a22203ebbf5a53204             3144 Packages
+ e1955b52818614c70a464c90acac3850a8a1b13f45c97a0d0816589775ef882c              961 Packages.gz
+ 60062d186eb80c38c081ed3a5730375a5421618797dcec856d3fcb8ca1961402             1004 Packages.xz
+SHA512:
+ d15dce0861252064e40c2c31755a6b6bffcdbfed2a462bbe458edc215e08662980f7d3852f31a3467a2ce85b0d5a5bd0d840d3a0c5b29b10b2e69177c2113015             3144 Packages
+ 5682cd6e6cfb672244b4e867df64b753c17dd958e0664c35d4dfab705ed960678de3a8ca4b6a3131ca83715afc62a94b5375ee197ff27eafe8da1a7ce7c425da              961 Packages.gz
+ 3946130a6351d4647898a430597c71fc98a9ff2fd370a2e9406022fe5549493fce28e0269b89023491eed9eb43d4e2b1a752ce32222b5cdc21c7a0cad34029bc             1004 Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iJcEARYKAD8WIQRQgiukkYQ6yrR/gZXGb2ij1HT/4QUCaywbpiEccmVwb3NpdG9y
+aW8tZG9zc2llQGNhcmluYWUtb3MucHQACgkQxm9oo9R0/+EiswEAzpmd1HEzxnh+
+YniHc/5niewVVmY9Edb/7nNQB64GBBQBANu302JLSkpmQx0I0RG5bXIrOmjMw/8N
+LBq+pr4xg9II
+=VdOA
+-----END PGP SIGNATURE-----
